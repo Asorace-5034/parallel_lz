@@ -1,4 +1,4 @@
-from task1 import ProducerConsumer
+from task1 import Cons
 from task2 import MonteCarloPi
 from task3 import AsyncEventCatch
 
