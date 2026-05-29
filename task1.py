@@ -5,7 +5,7 @@ import queue
 
 running = True #стоп для потоков
 
-class ProducerConsumer:
+class Cons:
     def __init__(self):
         self.q = queue.Queue(maxsize=10)
 
