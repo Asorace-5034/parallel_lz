@@ -25,7 +25,7 @@ class Cons:
                 number = self.q.get()
                 print(f"Обработано: {number}")
                 self.q.task_done()
-                time.sleep(0.5) #задержка
+                time.sleep(0.5) 
 
 
     def test(self):
@@ -34,7 +34,7 @@ class Cons:
         t2 = threading.Thread(target=self.consumer)
         t1.start()
         t2.start()
-        time.sleep(5) #ограничение времени работы потоков
+        time.sleep(5) #ограничение времени
         running = False
         t1.join()
         t2.join()
