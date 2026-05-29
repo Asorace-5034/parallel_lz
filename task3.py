@@ -1,7 +1,7 @@
 import asyncio
 import random
 
-class AsyncEventCatch:
+class Async:
     def __init__(self):
         self.event_catch = False #стоп
 
