@@ -1,10 +1,10 @@
 from task1 import Cons
 from task2 import MonteCarloPi
-from task3 import AsyncEventCatch
+from task3 import Async
 
 if __name__ == "__main__":
     print("Задание 1")
-    task1_obj = ProducerConsumer()
+    task1_obj = Cons()
     task1_obj.test()
     
     print("ЗАПУСК ЗАДАНИЯ 2")
@@ -12,6 +12,6 @@ if __name__ == "__main__":
     task2.calculate()
     
     print("Задание 3")
-    task3_obj = AsyncEventCatch()
+    task3_obj = Async()
     task3_obj.test()
     
